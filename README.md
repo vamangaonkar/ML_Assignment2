@@ -7,8 +7,8 @@
 
 
 ## 🔗 Links
-* **GitHub Repository:** [Replace with your repo link]
-* **Live Streamlit App:** [Replace with your deployed Streamlit app link]
+* **GitHub Repository:** https://github.com/vamangaonkar/ML_Assignment2.git
+* **Live Streamlit App:** https://mlassignment2-9fuq237ds9cct9mgfmbaqp.streamlit.app/
 
 ---
 
@@ -154,7 +154,7 @@ ML_Assignment_2/
 ### Setup & Execution
 ```bash
 # 1. Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/vamangaonkar/ML_Assignment2.git
 cd ML_Assignment_2
 
 # 2. Install dependencies
